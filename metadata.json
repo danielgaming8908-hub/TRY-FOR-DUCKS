@@ -1,0 +1,6 @@
+{
+  "name": "Duck Identifier",
+  "description": "Identify duck species by uploading photos, powered by Gemini AI and with an integrated offline journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
